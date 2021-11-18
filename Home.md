@@ -26,40 +26,40 @@ This web app is about Appointment tracking, we provide the back-end REST API (No
 * response
 > status code: 200
 > body
->>  { 
+> > ` { 
       "id" : 123,
       "title" : "XXXXXXXX",
       "desc" : "XXXXXXXXXXXXXXXXX"
-    }
+    }`
 ## POST /api/v1/appointments?date=YYYYMMDD
 * Note: if date is missing, default of current date will be used in the request
 * request body
-> {      
+> `{      
     "title": "*********",
     "desc" : "*****************"
-  }
+  }`
 * response
 > status code: 200
 > body
->> {   
+> > `{   
     "id": 666,   
     "title": "*********",
     "desc" : "*****************"
-  }
+  }`
 ## PUT /api/v1/appointments/{date}/{id}
 * request body
-> {      
+> ` {      
     "title": "*********",
     "desc" : "*****************"
-  }
+  }`
 * response
 > status code: 200
 > body
->> {   
+> > `{   
     "id": {id},   
     "title": "*********",
     "desc" : "*****************"
-  }
+  }`
 ## DELETE /api/v1/appointments/{date}/{id}
 * response
 > status code: 200
