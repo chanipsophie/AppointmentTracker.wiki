@@ -5,8 +5,8 @@ This web app is about Appointment tracking, we provide the back-end REST API (No
 * query string: date, val: a specific date with the format of YYYYMMDD (e.g. 20211116). 
 > Note: if not provided, a default query string will be included in the request, which will be the current date. 
 * response
-** status code: 200
-** body:
+> status code: 200
+> body:
 > > `{
   "date": YYYYMMDD,
   "appointments": [
