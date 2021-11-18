@@ -2,9 +2,9 @@
 
 This web app is about Appointment tracking, we provide the back-end REST API (Node.js) doc here. Basically, the APIs are for CRUD (Create, Read, Update, Delete). The APIs are listed as below:
 ## GET /api/v1/appointments?date=YYYYMMDD
-* query string: date, val: a specific date with the format of YYYYMMDD (e.g. 20211116). 
+> query string: date, val: a specific date with the format of YYYYMMDD (e.g. 20211116). 
 > Note: if not provided, a default query string will be included in the request, which will be the current date. 
-* response
+> response
 > status code: 200
 > body:
 > > `{
